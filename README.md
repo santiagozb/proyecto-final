@@ -1,5 +1,5 @@
 # proyecto-final
-SAFEKEY VAULT+ – README Oficial
+SAFEKEY VAULT – README
 1. Descripción General
 SAFEKEY VAULT+ es un gestor de contraseñas desarrollado en Python bajo principios de programación básica, diseño modular, recursividad, manejo de archivos y cifrado simple. Permite guardar, cifrar, consultar, editar y eliminar contraseñas de forma segura mediante consola.
 El sistema incluye:
